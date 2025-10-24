@@ -1,0 +1,75 @@
+#ifndef BINARYSEARCHTREE_H
+#define BINARYSEARCHTREE_H
+
+#include"TreeNode.h"
+
+
+
+class BinarySearchTree
+{
+    public:
+        ///the BST constructor
+        BinarySearchTree();
+
+        ///function that inserts a new node to the BST and puts the word pair as the node's data
+        TreeNode* InsertNode(TreeNode *, WordPair *);
+
+        ///function that returns the root pointer of the tree
+        TreeNode* getRoot();
+
+        ///function to print the binary search tree
+        void printBST(TreeNode *);
+
+    protected:
+
+    private:
+        TreeNode *root;
+
+};
+
+#endif // BINARYSEARCHTREE_H
+
+
+
+#include "BinarySearchTree.h"
+#include <iostream>
+
+using namespace std;
+
+BinarySearchTree::BinarySearchTree()
+{
+    root = nullptr;
+}
+
+TreeNode* BinarySearchTree::getRoot() {return root;}
+
+void BinarySearchTree::printBST(TreeNode *root)
+{
+    cout<<"in printBST\n\n";
+    cout<<"pair in printBST middle: "<<root->data->getPair()<<endl;
+    printBST(root->left);
+    cout<<"pair in printBST left: "<<root->data->getPair()<<endl;
+    printBST(root->rigth);
+    cout<<"pair in printBST right: "<<root->data->getPair()<<endl;
+    if(root == nullptr)
+    {
+        cout<<"root null\n";
+        return;
+    }
+}
+
+TreeNode* BinarySearchTree::InsertNode(TreeNode *root, WordPair *p)
+{
+    //cout<<"in InsertNode\n\n";
+    if(root == nullptr)
+    {
+       return new TreeNode(p);
+    }
+    else if(p->getPair() <= root->data->getPair())
+        InsertNode(root->left, p);
+    else
+        InsertNode(root->rigth, p);
+
+    cout<<root->data->getPair()<<endl;
+    return root;
+}

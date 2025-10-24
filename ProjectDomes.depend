@@ -1,0 +1,87 @@
+# depslib dependency file v1.0
+1688065570 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\main.cpp
+	<iostream>
+	<fstream>
+	<ctime>
+	<time.h>
+	<cstring>
+	<cctype>
+	"TextEditor.h"
+	"WordPair.h"
+	"UnsortedArray.h"
+	"SortedArray.h"
+	"BinarySearchTree.h"
+	"AvlTree.h"
+	"HashTable.h"
+
+1687765682 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\wordpair.h
+	<string>
+
+1687548871 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\wordpair.cpp
+	"WordPair.h"
+	<iostream>
+
+1687983495 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\unsortedarray.cpp
+	"UnsortedArray.h"
+	<iostream>
+
+1687548251 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\unsortedarray.h
+	"WordPair.h"
+
+1685642044 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\array.cpp
+	"Array.h"
+
+1685642039 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\array.h
+	"WordPair.h"
+
+1685647476 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\texteditor.h
+	<cstring>
+	<cctype>
+
+1688065444 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\sortedarray.cpp
+	"SortedArray.h"
+	<iostream>
+
+1687983427 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\sortedarray.h
+	"WordPair.h"
+
+1685748358 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\treenode.cpp
+	"TreeNode.h"
+
+1685748358 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\treenode.h
+	"WordPair.h"
+
+1687984519 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\binarysearchtree.cpp
+	"BinarySearchTree.h"
+	<iostream>
+
+1687984403 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\binarysearchtree.h
+	"WordPair.h"
+
+1688002223 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\avltree.cpp
+	"AvlTree.h"
+	<iostream>
+
+1688065477 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\avltree.h
+	"WordPair.h"
+	<iostream>
+
+1685872506 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\tempavl.cpp
+	"tempAVL.h"
+
+1685872612 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\tempavl.h
+	<iostream>
+	"WordPair.h"
+
+1687550611 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\hashnode.cpp
+
+1687550608 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\hashnode.h
+
+1688003010 source:c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\hashtable.cpp
+	"HashTable.h"
+
+1687550639 c:\users\sotir\onedrive\Έγγραφα\Δομές Δεδομένων\projectdomes\hashtable.h
+	"WordPair.h"
+	<iostream>
+	<cstring>
+
